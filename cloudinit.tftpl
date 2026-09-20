@@ -8,7 +8,7 @@ users:
       - ${ssh_public_key}
 runcmd:
   - |
-    curl -Lo /tmp/gitlab-runner-helper-images.deb "https://gitlab-runner-downloads.s3.amazonaws.com/v18.8.0/deb/gitlab-runner-helper-images.deb"
-    curl -Lo /tmp/gitlab-runner_amd64.deb "https://gitlab-runner-downloads.s3.amazonaws.com/v18.8.0/deb/gitlab-runner_amd64.deb"
+    curl -Lo /tmp/gitlab-runner-helper-images.deb "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/v19.3.3/deb/gitlab-runner-helper-images.deb"
+    curl -Lo /tmp/gitlab-runner_amd64.deb "https://s3.dualstack.us-east-1.amazonaws.com/gitlab-runner-downloads/v19.3.3/deb/gitlab-runner_amd64.deb"
     dpkg -i /tmp/gitlab-runner-helper-images.deb /tmp/gitlab-runner_amd64.deb
     apt-get install -f -y

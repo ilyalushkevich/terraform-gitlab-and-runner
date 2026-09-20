@@ -20,7 +20,7 @@ resource "yandex_compute_instance" "runner" {
     mode = "READ_WRITE"
     initialize_params {
       image_id = data.yandex_compute_image.boot_image.id
-      size     = 25
+      size     = 50
       type     = "network-hdd"
     }
   }

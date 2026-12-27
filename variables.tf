@@ -6,12 +6,12 @@
 
 variable "vpc_zone" {
   description = "(Required) - Зона доступности, в которой будет создан ВМ."
-  type = string
+  type        = string
 }
 
 variable "vpc_subnet_id" {
   description = "(Required) - Подcеть, в которой будет создан GitLab и ВМ."
-  type = string
+  type        = string
 }
 
 ###################################################
@@ -43,7 +43,6 @@ variable "gitlab_name" {
   type        = string
   default     = "gitlab"
 }
-
 
 ###################################################
 #

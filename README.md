@@ -29,7 +29,6 @@ No modules.
 | <a name="input_gitlab_admin_email"></a> [gitlab\_admin\_email](#input\_gitlab\_admin\_email) | (Required) - Адрес электронной почты админа. | `string` | n/a | yes |
 | <a name="input_gitlab_admin_login"></a> [gitlab\_admin\_login](#input\_gitlab\_admin\_login) | (Required) - Логин админа в GitLab инстансе. | `string` | n/a | yes |
 | <a name="input_gitlab_domain"></a> [gitlab\_domain](#input\_gitlab\_domain) | (Required) - Домен, по которому будет доступен GitLab инстанс.<br/>      Например, если вы указали: "mydomain", то GitLab будет доступен на домене: "mydomain.gitlab.yandexlcoud.net". | `string` | n/a | yes |
-| <a name="input_gitlab_name"></a> [gitlab\_name](#input\_gitlab\_name) | (Optional) - Имя GitLab инстанса. | `string` | `"gitlab"` | no |
 | <a name="input_ssh_public_key"></a> [ssh\_public\_key](#input\_ssh\_public\_key) | (Required) - Публичный SSH-ключ для удаленного доступа к ВМ. | `string` | n/a | yes |
 | <a name="input_vpc_subnet_id"></a> [vpc\_subnet\_id](#input\_vpc\_subnet\_id) | (Required) - Подcеть, в которой будет создан GitLab и ВМ. | `string` | n/a | yes |
 | <a name="input_vpc_zone"></a> [vpc\_zone](#input\_vpc\_zone) | (Required) - Зона доступности, в которой будет создан ВМ. | `string` | n/a | yes |

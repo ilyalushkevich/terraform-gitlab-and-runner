@@ -1,5 +1,5 @@
 resource "yandex_gitlab_instance" "gitlab" {
-  name                      = var.gitlab_name
+  name                      = "gitlab"
   resource_preset_id        = "s2.micro"
   disk_size                 = 30
   admin_login               = var.gitlab_admin_login

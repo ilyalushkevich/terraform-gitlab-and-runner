@@ -38,12 +38,6 @@ variable "gitlab_admin_email" {
   type        = string
 }
 
-variable "gitlab_name" {
-  description = "(Optional) - Имя GitLab инстанса."
-  type        = string
-  default     = "gitlab"
-}
-
 ###################################################
 #
 # RUNNER SETTINGS
